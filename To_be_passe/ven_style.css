@@ -1,0 +1,208 @@
+@media screen and (max-width: 768px) {
+    .navi ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navi li {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .navi a {
+        width: 100%;
+        text-align: left;
+    }
+
+    body {
+        margin: 10px;
+        background-size: cover;
+    }
+}
+
+body{ 
+    background-color: white;
+    margin: 20px;
+    background-image: url(images/vader.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: white;
+}
+
+.Myheader{
+    border-bottom: 5px solid #383838;
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background-color: #910007;
+}
+.navi h4{
+    margin-right: 200px;
+}
+.navi ul{
+    list-style-type: none;
+    background-color: #000000;
+    padding-top: 5px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navi a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-top: 5px;
+    display: block;
+    text-align: center;
+    transition: background-color 0.5s ease;
+}
+.navi a:hover{
+    background-color: #910007;
+}
+
+.navi li{
+    float: left;
+    margin: 0;
+    padding: 0;
+
+}
+.navi img{
+    margin: 5px;
+    border-radius: 25px;
+    margin-top: 3px;
+    border: #FB2C36 solid;
+}
+
+footer{
+    border: 3px solid black;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18;
+    font-weight: bold;
+    font-style: italic;
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background-color: black;
+    border: #910007 solid 5px;
+}
+
+.container {
+
+    scroll-margin-top: 150px;
+    background-color: #91000786;
+    color: rgb(137, 137, 137);
+    border: black solid 5px;
+    border-radius: 10px;
+    transition: background-color 0.5s ease-in-out;
+    transition: color 0.5s ease;
+    transition: font-size 0.5s ease;
+}
+
+.container:hover{
+    font-size: 1.25rem;
+    background-color: #910007dc;
+    color: white;
+
+}
+
+
+h1 {
+    text-align: center;
+}
+.container {
+    display: flow-root;
+    padding: 25px;
+
+}
+#about img{
+    border-radius: 10px;
+    margin: 20px;
+    border: 5px solid black;
+}
+#about img:hover{
+    border-radius: 25px;
+    margin: 20px;
+    border: 5px solid black;
+    height: 400px; width: 400px;
+}
+#IDpic{
+    float: left;
+}
+
+.container ul{
+    list-style-type: none;
+    margin: 0px;
+    overflow: hidden;
+}
+
+.container li{
+    margin-bottom: 10px;
+    transition: background-color 0.5s ease;
+    transition: font-size 0.5s ease;
+    transition: color 0.5 ease;
+}
+.container li:hover{
+    color: rgb(235, 0, 0);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    background-color: #000000e6;
+}
+
+a:visited {
+        color: rgb(255, 255, 255); 
+        text-decoration: none; 
+}
+
+#crow{
+    background-color: #000000;
+}
+#crow:hover{
+    border-radius: 50%;
+}
+.navi h4{
+    margin-left: 50px;
+    margin-right: 150px;
+}
+
+video{
+    border-radius: 15px;
+    border: 5px black solid;
+}
+
+#pokeButton{
+    background-color: #000000;
+    color: white;
+}
+
+#pokeButton:hover{
+    background-color: red;
+    color: black;
+     font-size: 1.2rem;
+}
+
+#pokemonFetcher{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+}
+
+
+#pokemonFetcher button{
+      margin: 5px;
+}
+
+#pokemonFetcher img:hover{
+    width: 150px;
+    height: 150px;
+}
